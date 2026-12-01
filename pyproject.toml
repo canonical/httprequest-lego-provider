@@ -114,6 +114,7 @@ lint = [
 unit = [
     {include-group = "charm"},
     "coverage[toml]",
+    "ops[testing]",
     "pytest",
     "pytest-django",
 ]
